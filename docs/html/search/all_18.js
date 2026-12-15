@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['phase_0',['phase',['../structirs__touch.html#a62514161fbb569a98efb1bc98d343725',1,'irs_touch']]],
+  ['pid_1',['17.2 Products that share a PID',['../md_docs_2protocol_2protocol.html#autotoc_md172-products-that-share-a-pid',1,'']]],
+  ['ping_20pong_2',['A.1 Ping-pong',['../md_docs_2protocol_2protocol.html#a1-ping-pong',1,'']]],
+  ['ping_20pong_20service_20keepalive_3',['10. Ping-pong service (keepalive)',['../md_docs_2protocol_2protocol.html#autotoc_md10-ping-pong-service-keepalive',1,'']]],
+  ['pixel_20data_4',['12.3 Pixel data',['../md_docs_2protocol_2protocol.html#autotoc_md123-pixel-data',1,'']]],
+  ['poll_5',['Poll',['../classinmusic_1_1remote__screen_1_1_context.html#aa38ce108c2506037361d36e35de326bc',1,'inmusic::remote_screen::Context']]],
+  ['pong_6',['A.1 Ping-pong',['../md_docs_2protocol_2protocol.html#a1-ping-pong',1,'']]],
+  ['pong_20service_20keepalive_7',['10. Ping-pong service (keepalive)',['../md_docs_2protocol_2protocol.html#autotoc_md10-ping-pong-service-keepalive',1,'']]],
+  ['powerdown_8',['PowerDown',['../classinmusic_1_1remote__screen_1_1_device.html#afc97de3d1b6268b6df83190e36e6ca2f',1,'inmusic::remote_screen::Device']]],
+  ['present_9',['5.1 When the interface is present',['../md_docs_2protocol_2protocol.html#autotoc_md51-when-the-interface-is-present',1,'']]],
+  ['presentframe_10',['PresentFrame',['../classinmusic_1_1remote__screen_1_1_device.html#aa93d02824c528caf8f633fb7038ee8f9',1,'inmusic::remote_screen::Device']]],
+  ['product_11',['product',['../structirs__product__info.html#a5126cbdc6ee6530b902c460b94ab8dc2',1,'irs_product_info::product'],['../structirs__device__info.html#a99b9311391bc674a9921140b0b7870a1',1,'irs_device_info::product'],['../structinmusic_1_1remote__screen_1_1_device_info.html#abef8effbbd9eed7fc498570a8a1d7fc3',1,'inmusic::remote_screen::DeviceInfo::product']]],
+  ['product_5fname_12',['product_name',['../structirs__device__info.html#a8e529c1b347103ee5bc252820c073689',1,'irs_device_info']]],
+  ['productname_13',['productName',['../structinmusic_1_1remote__screen_1_1_device_info.html#a94ca995a3de0645c904ae8bcb2c2d66c',1,'inmusic::remote_screen::DeviceInfo']]],
+  ['products_14',['Products',['../group__products.html',1,'']]],
+  ['products_20that_20share_20a_20pid_15',['17.2 Products that share a PID',['../md_docs_2protocol_2protocol.html#autotoc_md172-products-that-share-a-pid',1,'']]],
+  ['professional_20vid_200x09e8_16',['17.1 Akai Professional (VID &lt;span class=&quot;tt&quot;&gt;0x09E8&lt;/span&gt;)',['../md_docs_2protocol_2protocol.html#autotoc_md171-akai-professional-vid-0x09e8',1,'']]],
+  ['programming_20model_17',['Programming model',['../index.html#sdk_model',1,'']]],
+  ['protocol_18',['inMusic Remote Screen Protocol',['../md_docs_2protocol_2protocol.html',1,'']]],
+  ['protocol_20versions_19',['15.2 Control protocol versions',['../md_docs_2protocol_2protocol.html#autotoc_md152-control-protocol-versions',1,'']]],
+  ['protocol_5fversion_20',['protocol_version',['../structirs__device__info.html#a24c82295207d7d1d1b577df9fab145f8',1,'irs_device_info']]],
+  ['protocolversion_21',['protocolVersion',['../structinmusic_1_1remote__screen_1_1_device_info.html#a9c77030c6e5be7b0b3784e2a57286052',1,'inmusic::remote_screen::DeviceInfo']]]
+];
